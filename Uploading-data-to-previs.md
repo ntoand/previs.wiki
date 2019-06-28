@@ -1,3 +1,22 @@
+## You can import data to previs from local storage, a shared link or from mytardis
+
+### Local upload
+
+- Select "Local upload" option
+- Select a file or drag/drop a file to the dropzone
+
+### Shared link
+
+- Select "Shared link" option
+- Paste a Google shared link. Please make sure that anyone can access data with the link.
+
+### Mytardis
+
+- Select "Mytardis" option
+- Access public mytardis data or your data with mytardis API key
+- Browse to a dataset you want to import
+- Click "import" button to start
+
 ## previs accepts a variety of data types/formats:
 
 | Format                | Volume | Mesh  | Pointcloud | Hi-res image |
