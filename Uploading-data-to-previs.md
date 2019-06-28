@@ -1,5 +1,3 @@
-# Uploading data to previs
-
 ## previs accepts a variety of data types/formats:
 
 | Format                | Volume | Mesh  | Pointcloud | Hi-res image |
