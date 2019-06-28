@@ -62,6 +62,6 @@ Sample data: [ripple.las.zip](https://mivp-dws1.erc.monash.edu:3000/data/example
 
 - A Zip file contains a single .las, .laz, .ptx, .ply, .xyz, or .txt file (to reduce file size)
 
-### Image
+### High resolution image
 
 - A Zip file contains one or more images
