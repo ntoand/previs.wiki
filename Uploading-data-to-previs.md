@@ -40,7 +40,7 @@ Sample data: [tiffstack-foot.zip](https://mivp-dws1.erc.monash.edu:3000/data/exa
 
 **Note: 16-bit data will be converted to 8-bit and rescaled**
 
-- Create a directory to store slices
+- Create a directory to store slices **(no less than 5 slices)**
 - Slices (images or DICOM files) are named in order (e.g. 0001.dcm, 0002.dcm, ...)
 - Compress the directory into a zip file
 - For example, a zip file contains a tiff image stack:
@@ -83,4 +83,4 @@ Sample data: [ripple.las.zip](https://mivp-dws1.erc.monash.edu:3000/data/example
 
 ### High resolution image
 
-- A Zip file contains one or more images
+- A Zip file contains one or more images **(no more than 5 images)**
