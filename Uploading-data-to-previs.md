@@ -9,6 +9,7 @@
 
 - Select "Shared link" option
 - Paste a Google shared link. Please make sure that anyone can access data with the link.
+- You need to provide the file extension for the shared file so that previs can process the file.
 
 ### Mytardis
 
