@@ -1,4 +1,4 @@
-## You can import data to previs from local storage, a shared link or from mytardis
+## You can import data to previs from local storage, a shared link or mytardis
 
 ### Local upload
 
@@ -17,6 +17,13 @@
 - Access public mytardis data or your data with mytardis API key
 - Browse to a dataset you want to import
 - Click "import" button to start
+
+### Upload using a python script
+
+You can also upload data to previs using a python script
+- Go to your profile page
+- Generate an API key if you don't have one
+- Download "previs-upload.py" file and use it to upload your data to previs
 
 ## previs accepts a variety of data types/formats:
 
