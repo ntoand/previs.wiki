@@ -82,6 +82,7 @@ Sample data: [heart-bp3.0.zip](https://mivp-dws1.erc.monash.edu:3000/data/exampl
   - group3/
   - group3/yet-another-mesh.obj
   - group3/and-another-mesh.obj
+- for best results in VR provide the Mesh in Meters
 
 ### Pointcloud
 
